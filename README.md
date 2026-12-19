@@ -1,16 +1,46 @@
-## Hi there 👋
+Hi there! 👋 I'm Dhivya
 
-<!--
-**dhivya-tech77/dhivya-tech77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering (ECE) Student at KPR Institute of Engineering.
 
-Here are some ideas to get you started:
+👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I'm currently learning C Programming and Cybersecurity.
+- 💻 Interested in Technology and Electronics.
+- 🔐 Aspiring Cybersecurity Professional.
+- 🚀 Participated in 24 Hours Fusion Hackathon 2026.
+- 🤝 Always interested in learning new skills and exploring technology.
+
+🛠️ Technical Skills
+
+- C Programming (Learning)
+- Basic Cybersecurity
+- Electronics and Communication
+- GitHub
+
+📜 Certifications
+
+- AWS Cloud Practitioner Essentials
+- AWS Technical Essentials
+- Job Roles in the Cloud
+- Gemini Certified Student
+
+🏆 Achievements & Participation
+
+- 24 Hours Fusion Hackathon 2026 – Participant
+- Project Expo – Participant
+- EC-Council Workshop – Participant
+- CPR Training
+
+💡 Project
+
+Food Freshness Detector
+
+Participated in Fusion Hackathon 2026 with Team Inovexa.
+
+🎯 Career Goal
+
+To continuously improve my technical skills and build a successful career in the technology and cybersecurity field.
+
+---
+
+⭐ Thank you for visiting my GitHub Profile!
